@@ -23,7 +23,13 @@ JIRA_KEY='your_token_string'
 
 ## Bitbucket personal access token
 1. Go to `Manage account` setting.
+
+    ![manage account](https://github.com/XiaowenJiang/mozaik-ext-bitbucket/blob/master/preview/wiki/bitbucket_manage_account.png)
+
 2. From the left side bar, choose `Personal access tokens` and click `Create a token`.
+
+    ![personal access tokens](https://github.com/XiaowenJiang/mozaik-ext-bitbucket/blob/master/preview/wiki/bitbucket_personal_access_tokens.png)
+
 3. Copy the generated token string and configure it in the .env file as:
 ```bash
 BITBUCKET_KEY='your_token_string'
