@@ -1,6 +1,14 @@
 ## Jenkins personal access token
 1. Log in to the Jenkins account and click `Configure` in the user's settings.
+
+    ![Configure](https://github.com/XiaowenJiang/mozaik-ext-jenkins/blob/master/preview/wiki/jenkins_configure.png)
+
 2. Click `Add new Token` in the `API Token` section, name the token and click `generate`.
+
+    ![API token](https://github.com/XiaowenJiang/mozaik-ext-jenkins/blob/master/preview/wiki/jenkins_api_token.png)
+
+    ![generate token](https://github.com/XiaowenJiang/mozaik-ext-jenkins/blob/master/preview/wiki/jenkins_generate_new_token.png)
+
 3. Copy the generated token string and configure it in the .env file as:
 ```bash
 JENKINS_PASS='your_token_string'
